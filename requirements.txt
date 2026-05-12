@@ -1,0 +1,2 @@
+# Official Prosperity submissions run inside IMC's provided environment.
+# The final_submission.py files only rely on Python standard library plus the provided datamodel.py.
